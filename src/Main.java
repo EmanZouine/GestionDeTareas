@@ -9,4 +9,8 @@ public class Main {
         System.out.println("Bienvenido al gestor de tareas");
         ArrayList<Task> tareas = new ArrayList<Task>();
     }
+
+    public void eliminar(ArrayList<Task> tareas){
+        tareas.removeFirst();
+    }
 }
